@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const lines=document.getElementById('lines'),add=document.getElementById('addline');if(add&&lines){add.addEventListener('click',()=>{const clone=lines.firstElementChild.cloneNode(true);clone.querySelector('select').selectedIndex=0;clone.querySelector('input').value='1';lines.appendChild(clone);});}});
